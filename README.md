@@ -130,6 +130,12 @@ Applying networking concepts across DevOps systems, including:
 
 ---
 
+### 8. Protocols and Web Traffic
+
+[View Protocols and Web Traffic](./08-protocols-and-web-traffic.md)
+
+---
+
 ## Featured Project
 
 ### Domain, EC2 and DNS Project
